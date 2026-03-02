@@ -1,4 +1,4 @@
-# 🐍 Snake Game (Python Turtle)
+# 🐍 Snake Game (Python Turtle) - Turtle GUI
 
 A classic **Snake Game** built using **Python and the Turtle Graphics module**, featuring smooth movement, real-time score tracking, colorful food generation, and collision-based game-over logic.
 
